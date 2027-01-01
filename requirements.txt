@@ -1,0 +1,8 @@
+# Reference benchmark environment:
+#   Linux (x86_64, kernel 5.15.0, glibc 2.35), Python 3.11.8, GCC 11.4.0 (-O3 -mpopcnt -shared -fPIC)
+numpy==1.26.4
+scipy==1.13.0
+scikit-learn==1.4.2
+threadpoolctl==3.5.0
+duckdb==2.0.1
+matplotlib==3.9.0

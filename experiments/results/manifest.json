@@ -1,0 +1,186 @@
+{
+  "manifest_version": 1,
+  "scope": "Inventory of recorded JSON results in the reproducibility release",
+  "source_directory": "experiments/results",
+  "notes": [
+    "This upload candidate records the current result files without moving or deleting the local originals.",
+    "Host-specific hardware and cgroup metadata listed in sanitized_fields were removed from this candidate.",
+    "paper_linked identifies results named by the paper-to-artifact map in README.md.",
+    "supporting_validation identifies recorded checks retained for audit context."
+  ],
+  "files": [
+    {
+      "path": "experiments/results/exp10_qcsp_bridge_audit.json",
+      "bytes": 4198903,
+      "sha256": "1355f3456936d42031b9328aa2daa8fab5826e08c60464bfd1133872339cbb58",
+      "role": "paper_linked",
+      "paper_sections": [
+        "7.3"
+      ],
+      "description": "Expressiveness and OrderCut"
+    },
+    {
+      "path": "experiments/results/exp11_systems_1m_c99.json",
+      "bytes": 127332,
+      "sha256": "2b3e348e4ed5fb6d98d2a3299cd56efe6a73c49e6635c00439a493eafd721920",
+      "role": "paper_linked",
+      "paper_sections": [
+        "7.5"
+      ],
+      "description": "Scaling, updates and system performance"
+    },
+    {
+      "path": "experiments/results/exp13_clipped3_exact.json",
+      "bytes": 225565,
+      "sha256": "bdefddc3827dcbcc7b5585deaf536c9e45342f61b66e67f39dfdab0ae83de7da",
+      "role": "paper_linked",
+      "paper_sections": [
+        "supplementary"
+      ],
+      "description": "Supplementary composite-workload audit"
+    },
+    {
+      "path": "experiments/results/exp13_formal12.json",
+      "bytes": 364836,
+      "sha256": "0a4993655e6af89b28323a4b92762958367e2ede52a7a95ed5287f84a5b66b9b",
+      "role": "paper_linked",
+      "paper_sections": [
+        "supplementary"
+      ],
+      "description": "Supplementary composite-workload audit"
+    },
+    {
+      "path": "experiments/results/exp1_security_redteam.json",
+      "bytes": 48963,
+      "sha256": "ca3669f95cee2c2ffa2b2071e4618af94511e7fd0bd739b74b57918d7ffc5e21",
+      "role": "paper_linked",
+      "paper_sections": [
+        "7.2"
+      ],
+      "description": "Materialization drift and split savings"
+    },
+    {
+      "path": "experiments/results/exp2_market_and_cq.json",
+      "bytes": 226583,
+      "sha256": "b10bb93e33fcde184a17b00d996af0a182baa431c056559aae6e2e5a00283103",
+      "role": "supporting_validation",
+      "paper_sections": [],
+      "description": "Market and conjunctive-query supporting checks"
+    },
+    {
+      "path": "experiments/results/exp3_kinfinity_scaling.json",
+      "bytes": 171228,
+      "sha256": "2e47a0f47a4987a327e356d83f8937b5fc02e13017e2192ac3b9645cef3073d4",
+      "role": "paper_linked",
+      "paper_sections": [
+        "7.5"
+      ],
+      "description": "Scaling, updates and system performance"
+    },
+    {
+      "path": "experiments/results/exp4_systems_and_updates.json",
+      "bytes": 66057,
+      "sha256": "c16f60545478eca37e795efc7bbf76064b59f462e34606b3eff9954766413c02",
+      "role": "paper_linked",
+      "paper_sections": [
+        "7.5"
+      ],
+      "description": "Scaling, updates and system performance"
+    },
+    {
+      "path": "experiments/results/exp5_basis_audit.json",
+      "bytes": 452990,
+      "sha256": "6d447d3bebe15223919d9de4db30e33fcc944ac6a421e742eb265bf05becf15c",
+      "role": "supporting_validation",
+      "paper_sections": [],
+      "description": "Basis audit supporting the recorded release checks"
+    },
+    {
+      "path": "experiments/results/exp5_deployment.json",
+      "bytes": 13265823,
+      "sha256": "8d95cd85514a40ba9c77654f5ee5fa89ddf9e1a908c61563061e552995126d90",
+      "role": "paper_linked",
+      "paper_sections": [
+        "7.4"
+      ],
+      "description": "Certified shortfalls and settlement"
+    },
+    {
+      "path": "experiments/results/exp5_matched_controls.json",
+      "bytes": 7561539,
+      "sha256": "ebae43a531c1463d7b80a6e26d15b3d7c53b1081e01cd87a61f7f8e954a25f37",
+      "role": "paper_linked",
+      "paper_sections": [
+        "7.3"
+      ],
+      "description": "Expressiveness and OrderCut"
+    },
+    {
+      "path": "experiments/results/exp5_rational.json",
+      "bytes": 1380185,
+      "sha256": "2e58feceefaf5306a618cf949930a9c443a58faa780ca814d5f56bc43d151143",
+      "role": "paper_linked",
+      "paper_sections": [
+        "7.4"
+      ],
+      "description": "Certified shortfalls and settlement"
+    },
+    {
+      "path": "experiments/results/exp5_settlement.json",
+      "bytes": 2460785,
+      "sha256": "cb251303df01c83ad54bad838d05bfb5e121336f4f752c747edbae45731ecd19",
+      "role": "paper_linked",
+      "paper_sections": [
+        "7.4"
+      ],
+      "description": "Certified shortfalls and settlement"
+    },
+    {
+      "path": "experiments/results/exp5_split_truth.json",
+      "bytes": 4259760,
+      "sha256": "4d68979ed022d49da4b32cb66c7f820dc95f4edd17c9068408b8222ac2b67154",
+      "role": "paper_linked",
+      "paper_sections": [
+        "7.2"
+      ],
+      "description": "Materialization drift and split savings"
+    },
+    {
+      "path": "experiments/results/exp8_t2_extensions.json",
+      "bytes": 696521,
+      "sha256": "c100924fc032148d02023679a5e79d732d3a63f61834563a9782827593e04027",
+      "role": "paper_linked",
+      "paper_sections": [
+        "7.2"
+      ],
+      "description": "Materialization drift and split savings"
+    },
+    {
+      "path": "experiments/results/exp9_e2e_latency_audit.json",
+      "bytes": 113433,
+      "sha256": "6ad57a8ff450e0b50811c4668c9b42fecf03fc4f4f3fa231996602824d5e3290",
+      "role": "paper_linked",
+      "paper_sections": [
+        "7.5"
+      ],
+      "description": "Scaling, updates and system performance"
+    }
+  ],
+  "upload_candidate_sanitized": true,
+  "raw_files_retained_locally": true,
+  "sanitized_fields": {
+    "experiments/results/exp4_systems_and_updates.json": [
+      "hardware"
+    ],
+    "experiments/results/exp9_e2e_latency_audit.json": [
+      "hardware_and_cgroup"
+    ],
+    "experiments/results/exp11_systems_1m_c99.json": [
+      "hardware_and_cgroup",
+      "post_run_cgroup_check"
+    ],
+    "experiments/results/exp10_qcsp_bridge_audit.json": [
+      "lineage.cgroup_v2"
+    ]
+  }
+}
