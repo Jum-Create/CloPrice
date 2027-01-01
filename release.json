@@ -58,7 +58,7 @@
     "experiments/results/exp9_e2e_latency_audit.json": "6ad57a8ff450e0b50811c4668c9b42fecf03fc4f4f3fa231996602824d5e3290",
     "experiments/results/manifest.json": "a9b3c846f6e88c7ee673b4b8c55a091cacc8bf34d24f0446edd5efff60505003",
     "requirements.txt": "7fe94b7e23e55db67c62bcf6689cae9d9eeb1be0ad7243241aabc716c1caf7a1",
-    "supplementary.pdf": "490d07ee0f709dc4afb8167a698199a2f3cd531c583fc90efb54205ed0a16ee6",
+    "supplementary.pdf": "13edbf760854c27a1d50cf6a72c230bfa6e2ffacc08d7dbcfabcb16f2a7ec9d1",
     "theory/README.md": "95ac582cbebb44801060910eef574098f246c31cbe3cfbe7fb8ffd3bdb943041",
     "theory/theorem_verification_report.json": "6b4adf9dd0edf68ec0d41a7481f03a3efc11600a9176f1a1b6a5f9569d914eab",
     "theory/verify_all_theorems.py": "568b0abf45a5ee0b720a2b3e8b55ccf4665888a6af26f7ab94f17ef952dc0e0c",
