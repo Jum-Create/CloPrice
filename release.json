@@ -2,7 +2,7 @@
   "paper_title": "Same Knowledge, Same Price: Bounded-Arbitrage Pricing over Deductive Closures",
   "release_version": "v1.0.0",
   "release_tag": "v1.0.0",
-  "source_commit_sha": "d6bc5899bdbd0844cdade907f0b55d08596bccf5",
+  "source_commit_sha": "0d39c02bcf3535fff1ea696c7177f80e6fe79450",
   "release_date_utc": "2027-01-01T06:20:00Z",
   "release_scope": "Reproducibility core implementation, selected experiment drivers, recorded results and their integrity inventory. Host-specific hardware and cgroup metadata are removed from this release. The complete theory is provided in the supplementary material. Internal diagnostics, dated validation archives and raw third-party data are excluded. The release includes the figure-generation scripts.",
   "release_sha256": {
