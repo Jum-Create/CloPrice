@@ -1,6 +1,6 @@
 {
   "manifest_version": 1,
-  "scope": "Inventory of recorded JSON results in the reproducibility release",
+  "scope": "Inventory of recorded JSON results in the paper-matched release",
   "source_directory": "experiments/results",
   "notes": [
     "This upload candidate records the current result files without moving or deleting the local originals.",
